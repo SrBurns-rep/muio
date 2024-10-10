@@ -1,0 +1,13 @@
+iotd-backups/
+.pio
+.vscode
+.idea
+*.o
+*.a
+*.elf
+*.hex
+*.lst
+*.bin
+*.map
+.clangd
+.cache
