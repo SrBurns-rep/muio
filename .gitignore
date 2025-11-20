@@ -1,4 +1,5 @@
 iotd-backups/
+reference/
 .pio
 .vscode
 .idea
@@ -11,3 +12,5 @@ iotd-backups/
 *.map
 .clangd
 .cache
+\#auto_saved_files\#
+~iotd.kicad_sch.lck

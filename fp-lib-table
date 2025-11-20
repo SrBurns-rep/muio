@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "IOTD-footprints")(type "KiCad")(uri "${KIPRJMOD}/IOTD-footprints.pretty")(options "")(descr ""))
+)

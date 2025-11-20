@@ -1,0 +1,117 @@
+(footprint "FOOTPRINT-SMDH0805B020TF"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ef2693d0-9678-41ed-a0ac-62d8c5f67703")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SMDH0805B020TF"
+		(at 0.3 1.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "24457ba9-5508-401f-8fcb-f34b85ebf493")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://br.mouser.com/datasheet/3/508/1/smdh0805.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8263f7fe-4f11-4ec2-87c5-058badc7e4e5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "de971af8-0aa1-4db4-b40a-65018485d265")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -1.6 -1.5)
+		(end -0.6 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "3cfec96a-b1e4-4062-9c09-0c0236f64429")
+	)
+	(fp_rect
+		(start 0.6 -1.5)
+		(end 1.6 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "8bf3d0eb-543b-4da6-bd38-ed41c51af7eb")
+	)
+	(fp_rect
+		(start -1.9 -1.8)
+		(end 1.9 0.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "2e72bc88-a6a0-4ab0-b39e-10ea58232691")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.9 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1bd5afd7-09b2-48c7-9bbc-c8d301bd3331")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.1 -0.75 90)
+		(size 1.905 1.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "dd14b694-c84e-44af-a93c-83db965ffdde")
+	)
+	(pad "2" smd roundrect
+		(at 1.1 -0.75 90)
+		(size 1.905 1.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "cd80895e-743b-40d4-8048-2f474fc7e2d5")
+	)
+	(embedded_fonts no)
+)
